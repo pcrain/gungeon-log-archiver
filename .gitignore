@@ -1,0 +1,14 @@
+*~
+_*
+bin/*
+obj/*
+*.sublime-workspace
+*.csproj.new
+# .bnk files double the size if we're already including the .wav files
+*.bnk
+*.aseprite
+Sounds-unedited/*
+.todo
+Resources/Atlases/*
+*.sublime-project
+packages/
